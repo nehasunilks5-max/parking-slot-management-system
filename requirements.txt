@@ -1,0 +1,5 @@
+gradio
+pandas
+qrcode[pil]
+reportlab
+python-dotenv
